@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:10:06Z",
+ "updated": "2026-11-30T18:11:54Z",
  "source": "minecraftotherpacks/world2/players/stats",
  "serverTicks": 29037360,
  "players": [
@@ -228,19 +228,19 @@
    "uuid": "880f5688-94d3-44ee-873c-d05d49ff035d",
    "name": "Ahxibrause",
    "firstSeen": null,
-   "lastSeen": "2026-11-30T18:10:14Z",
-   "playTicks": 7350790,
+   "lastSeen": "2026-11-30T18:10:39Z",
+   "playTicks": 7357293,
    "deaths": 3,
-   "mobKills": 8806,
+   "mobKills": 8809,
    "playerKills": 3,
    "killedByPlayers": 0,
-   "damageDealt": 572426,
-   "damageTaken": 108423,
-   "distanceCm": 86006991,
-   "walkCm": 25228698,
-   "flyCm": 40688693,
-   "jumps": 110161,
-   "mined": 144882,
+   "damageDealt": 572868,
+   "damageTaken": 108494,
+   "distanceCm": 86219465,
+   "walkCm": 25241802,
+   "flyCm": 40843747,
+   "jumps": 110249,
+   "mined": 144888,
    "topMined": [
     [
      "stone",
@@ -343,19 +343,19 @@
    "uuid": "3836f5a5-92f0-447b-8761-b57ca1441a8b",
    "name": "Ogerxy",
    "firstSeen": "2026-10-11T15:50:26Z",
-   "lastSeen": "2026-11-24T18:45:00Z",
-   "playTicks": 6558386,
+   "lastSeen": "2026-11-30T18:10:39Z",
+   "playTicks": 6564551,
    "deaths": 3,
-   "mobKills": 2226,
+   "mobKills": 2229,
    "playerKills": 0,
    "killedByPlayers": 1,
-   "damageDealt": 192330,
-   "damageTaken": 47103,
-   "distanceCm": 53811311,
-   "walkCm": 22249101,
-   "flyCm": 21581949,
-   "jumps": 94531,
-   "mined": 146153,
+   "damageDealt": 192868,
+   "damageTaken": 47131,
+   "distanceCm": 53916549,
+   "walkCm": 22273871,
+   "flyCm": 21631211,
+   "jumps": 94678,
+   "mined": 146204,
    "topMined": [
     [
      "netherrack",
@@ -396,7 +396,7 @@
     ],
     [
      "skeleton",
-     183
+     186
     ]
    ],
    "topKilledBy": [
