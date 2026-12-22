@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T16:44:11Z",
+ "updated": "2026-12-22T16:45:56Z",
  "source": "minecraftotherpacks/world2/players/stats",
- "serverTicks": 29115978,
+ "serverTicks": 29121978,
  "players": [
   {
    "uuid": "9df12299-a1e8-427c-9a1a-6b398f94d238",
@@ -122,18 +122,18 @@
    "uuid": "5719c3b9-dc7d-4ece-ad63-992ea3ff581a",
    "name": "4rtjom",
    "firstSeen": null,
-   "lastSeen": "2026-11-12T14:16:47Z",
-   "playTicks": 9116112,
+   "lastSeen": "2026-12-22T16:45:01Z",
+   "playTicks": 9122112,
    "deaths": 0,
-   "mobKills": 5172,
+   "mobKills": 5173,
    "playerKills": 4,
    "killedByPlayers": 0,
-   "damageDealt": 662192,
-   "damageTaken": 113602,
-   "distanceCm": 148721173,
-   "walkCm": 38344607,
-   "flyCm": 60944050,
-   "jumps": 189356,
+   "damageDealt": 662392,
+   "damageTaken": 113620,
+   "distanceCm": 148884267,
+   "walkCm": 38370579,
+   "flyCm": 61077662,
+   "jumps": 189509,
    "mined": 98629,
    "topMined": [
     [
@@ -175,7 +175,7 @@
     ],
     [
      "zombie",
-     481
+     482
     ]
    ],
    "topKilledBy": [],
@@ -2810,8 +2810,8 @@
     "rendered": "2026-12-22T16:44:11Z"
    },
    "0.-6": {
-    "mtime": "2026-11-22T14:33:06Z",
-    "rendered": "2026-11-22T17:33:13Z"
+    "mtime": "2026-12-22T16:43:42Z",
+    "rendered": "2026-12-22T16:45:56Z"
    },
    "2.-4": {
     "mtime": "2026-11-05T19:41:53Z",
@@ -2842,8 +2842,8 @@
     "rendered": "2026-11-22T17:03:20Z"
    },
    "-1.-1": {
-    "mtime": "2026-11-24T18:57:17Z",
-    "rendered": "2026-11-24T21:39:34Z"
+    "mtime": "2026-12-22T16:43:24Z",
+    "rendered": "2026-12-22T16:45:56Z"
    },
    "3.-1": {
     "mtime": "2026-11-22T15:14:56Z",
@@ -2894,8 +2894,8 @@
     "rendered": "2026-11-23T18:04:08Z"
    },
    "-2.-5": {
-    "mtime": "2026-11-22T14:33:05Z",
-    "rendered": "2026-11-22T14:34:07Z"
+    "mtime": "2026-12-22T16:43:41Z",
+    "rendered": "2026-12-22T16:45:56Z"
    },
    "-3.6": {
     "mtime": "2026-11-23T17:55:24Z",
@@ -2910,8 +2910,8 @@
     "rendered": "2026-11-22T14:34:07Z"
    },
    "0.-5": {
-    "mtime": "2026-11-22T14:32:53Z",
-    "rendered": "2026-11-22T14:34:07Z"
+    "mtime": "2026-12-22T16:43:42Z",
+    "rendered": "2026-12-22T16:45:56Z"
    },
    "2.-2": {
     "mtime": "2026-11-22T14:03:43Z",
