@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T16:47:42Z",
+ "updated": "2026-12-22T16:50:57Z",
  "source": "minecraftotherpacks/world2/players/stats",
- "serverTicks": 29121978,
+ "serverTicks": 29127978,
  "players": [
   {
    "uuid": "9df12299-a1e8-427c-9a1a-6b398f94d238",
@@ -122,19 +122,19 @@
    "uuid": "5719c3b9-dc7d-4ece-ad63-992ea3ff581a",
    "name": "4rtjom",
    "firstSeen": null,
-   "lastSeen": "2026-12-22T16:45:01Z",
-   "playTicks": 9122112,
+   "lastSeen": "2026-12-22T16:50:01Z",
+   "playTicks": 9128112,
    "deaths": 0,
-   "mobKills": 5173,
+   "mobKills": 5175,
    "playerKills": 4,
    "killedByPlayers": 0,
-   "damageDealt": 662392,
-   "damageTaken": 113620,
-   "distanceCm": 148884267,
-   "walkCm": 38370579,
-   "flyCm": 61077662,
-   "jumps": 189509,
-   "mined": 98629,
+   "damageDealt": 662752,
+   "damageTaken": 113657,
+   "distanceCm": 148978634,
+   "walkCm": 38415546,
+   "flyCm": 61123485,
+   "jumps": 189572,
+   "mined": 99006,
    "topMined": [
     [
      "netherrack",
@@ -149,7 +149,7 @@
      6848
     ]
    ],
-   "crafted": 114556,
+   "crafted": 114580,
    "topCrafted": [
     [
      "stick",
@@ -171,7 +171,7 @@
     ],
     [
      "skeleton",
-     530
+     531
     ],
     [
      "zombie",
